@@ -1,0 +1,203 @@
+/* Cyberpunk, Glassmorphism & Aurora Gradient Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+/* Global Reset & Typography */
+html, body, [data-testid="stAppViewContainer"] {
+    background-color: #050816 !important;
+    background-image: 
+        radial-gradient(at 10% 20%, rgba(123, 47, 247, 0.15) 0px, transparent 50%),
+        radial-gradient(at 90% 80%, rgba(0, 212, 255, 0.12) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(255, 60, 172, 0.05) 0px, transparent 50%) !important;
+    font-family: 'Outfit', sans-serif !important;
+    color: #E2E8F0 !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.5px !important;
+    color: #FFFFFF !important;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+/* Sidebar Custom Styling */
+[data-testid="stSidebar"] {
+    background-color: rgba(5, 8, 22, 0.8) !important;
+    backdrop-filter: blur(20px) !important;
+    border-right: 1px solid rgba(123, 47, 247, 0.2) !important;
+}
+
+/* Glassmorphism Floating Cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.04) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 16px !important;
+    padding: 24px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px) !important;
+    border-color: rgba(0, 212, 255, 0.4) !important;
+    box-shadow: 0 12px 40px 0 rgba(0, 212, 255, 0.15) !important;
+}
+
+/* Cyberpunk Neon Glow Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #7B2FF7 0%, #FF3CAC 100%) !important;
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px !important;
+    border: none !important;
+    border-radius: 30px !important;
+    padding: 12px 28px !important;
+    box-shadow: 0 4px 15px rgba(123, 47, 247, 0.4) !important;
+    transition: all 0.3s ease !important;
+    width: 100% !important;
+    text-transform: uppercase !important;
+    font-size: 14px !important;
+}
+
+.stButton > button:hover {
+    transform: scale(1.03) !important;
+    box-shadow: 0 6px 20px rgba(0, 212, 255, 0.6) !important;
+    background: linear-gradient(135deg, #00D4FF 0%, #7B2FF7 100%) !important;
+    color: #FFFFFF !important;
+}
+
+.stButton > button:active {
+    transform: scale(0.98) !important;
+}
+
+/* Input Fields overrides */
+div[data-baseweb="select"], div[data-baseweb="input"], div[data-baseweb="slider"] {
+    background-color: rgba(255, 255, 255, 0.03) !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+input, select, textarea {
+    color: #FFFFFF !important;
+}
+
+/* Custom Audio Player Wrapper */
+.custom-audio-player {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(123, 47, 247, 0.3) !important;
+    border-radius: 20px !important;
+    padding: 20px !important;
+    margin-top: 15px !important;
+    box-shadow: 0 10px 30px rgba(123, 47, 247, 0.1) !important;
+}
+
+/* Equalizer Bars Animation */
+.equalizer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 40px;
+    width: 100%;
+    gap: 4px;
+    margin: 15px 0;
+}
+
+.bar {
+    width: 4px;
+    height: 5px;
+    background: linear-gradient(to top, #7B2FF7, #00D4FF);
+    animation: bounce 0.8s ease infinite alternate;
+    border-radius: 2px;
+}
+
+.bar:nth-child(2) { animation-delay: 0.1s; animation-duration: 0.6s; }
+.bar:nth-child(3) { animation-delay: 0.3s; animation-duration: 0.9s; }
+.bar:nth-child(4) { animation-delay: 0.2s; animation-duration: 0.7s; }
+.bar:nth-child(5) { animation-delay: 0.4s; animation-duration: 0.5s; }
+.bar:nth-child(6) { animation-delay: 0.15s; animation-duration: 0.85s; }
+.bar:nth-child(7) { animation-delay: 0.25s; animation-duration: 0.65s; }
+.bar:nth-child(8) { animation-delay: 0.35s; animation-duration: 0.75s; }
+
+@keyframes bounce {
+    0% { height: 5px; }
+    100% { height: 35px; }
+}
+
+/* Animated Music Notes Background Particles */
+.music-note {
+    position: absolute;
+    color: rgba(0, 212, 255, 0.15);
+    font-size: 24px;
+    pointer-events: none;
+    animation: floatUp 8s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Typing Effect for Hero Title */
+.typing-title {
+    border-right: 2px solid #00D4FF;
+    white-space: nowrap;
+    animation: blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #00D4FF }
+}
+
+/* Genre Cards Grid UI */
+.genre-card {
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.genre-card.active {
+    background: linear-gradient(135deg, rgba(123, 47, 247, 0.2) 0%, rgba(0, 212, 255, 0.2) 100%);
+    border: 1px solid #00D4FF;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+}
+
+.genre-card:hover {
+    transform: scale(1.05);
+    border-color: #7B2FF7;
+}
+
+/* Mini Floating Player style */
+.floating-mini-player {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background: rgba(5, 8, 22, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid #FF3CAC;
+    border-radius: 12px;
+    padding: 12px;
+    z-index: 9999;
+    box-shadow: 0 0 20px rgba(255, 60, 172, 0.25);
+}

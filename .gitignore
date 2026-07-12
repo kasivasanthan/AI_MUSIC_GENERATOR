@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases
+database/*.db
+*.db
+
+# Model weights and dataset caches
+models/*.pth
+models/*.pt
+models/*.pkl
+!models/.gitkeep
+
+# Generated Music cache
+generated_music/*
+!generated_music/.gitkeep
+
+# Exported pdfs and CSVs
+exports/*
+!exports/.gitkeep
+
+# App logs
+logs/*
+!logs/.gitkeep
+
+
+# Environment variables
+.env
+.venv
+venv/
+ENV/
+env/
